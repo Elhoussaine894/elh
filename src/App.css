@@ -1,5 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Outfit:wght@100..900&display=swap');
 
+.caraousel-first-image{
+  height: 50%;
+  width: 50%;
+}
+
 .heading1 {
   font-family: 'Outfit', sans-serif;
   font-optical-sizing: auto;
@@ -172,6 +177,11 @@
   padding: 40px 0px 50px 75px;
   align-items: center;
   justify-content: center;
+}
+
+.caraousel-first-image{
+  width: min(80px, 20vw);
+  height: auto;
 }
 
 .title{

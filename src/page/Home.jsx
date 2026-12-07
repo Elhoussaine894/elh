@@ -19,7 +19,7 @@ function Home () {
             <WhatWeDo />
             <img className = "home" src = {i1}
             srcSet = {`${i3} 500w, ${i2} 800w, ${i1} 1200w`}
-            sizes = "(max-width: 600px) 100vw, 100vw"
+            sizes = "(max-width: 400px) 100vw, 100vw"
             alt = "flower" />
             <WorkWithUs />
             <Footer />

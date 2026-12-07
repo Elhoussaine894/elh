@@ -1,6 +1,6 @@
 
 import { NavLink } from "react-router"
-import { useState } from 'react'
+
 import '../styles/Navbar.css'
 
 function Navbar (){
@@ -12,6 +12,8 @@ function Navbar (){
             <NavLink to="/about">About</NavLink>
             <NavLink to="/gallery">Gallery</NavLink>
             <NavLink to ="/menu">Menu</NavLink>
+            <NavLink to="/signup">SignUp</NavLink>
+            <NavLink to="/login">LogIn</NavLink>
             </div>
         </nav>
     )

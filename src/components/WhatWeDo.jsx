@@ -1,7 +1,7 @@
 import Section1 from './Section1'
-import i1 from '../assets/section1/Image.png'
-import i2 from '../assets/section1/Image-1.png'
-import i3 from '../assets/section1/Image-2.png'
+import i1 from '../assets/Section1/Image.png'
+import i2 from '../assets/Section1/Image-1.png'
+import i3 from '../assets/Section1/Image-2.png'
 
 function WhatWeDo() {
     return(

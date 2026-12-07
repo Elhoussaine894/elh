@@ -1,4 +1,4 @@
-import i1 from '../assets/dot.png'
+import i1 from '../assets/Dot.png'
 
 function Button ({buttonName}) {
     return(
